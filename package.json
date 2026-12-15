@@ -1,0 +1,11 @@
+{
+  "name": "shopify-eu-omnibus-cart-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI checking Shopify /cart.js, EU Omnibus 30-day prior-price cues & Directive (EU) 2023/2673 withdrawal readiness.",
+  "bin": {
+    "shopify-omnibus-check": "./check-store.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://vericart.dynonode.com/"
+}
